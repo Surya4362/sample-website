@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ivy Kids Preschool, Hosur</title>
+<meta name="claude:search" content="A one-page website for Ivy Kids Preschool in Hosur. Parents can see programmes by age with a toy-block picker, find the address and send an admission enquiry. Bright, mobile-friendly preschool design.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#35264a;--soft:#f3ecf8;--sky:#dcf3ff;--p:#7f52a3;--head:#6c3f91;--y:#ffcd00;--o:#ff6f42;--g:#6db060;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1d1528;--ink:#f1eaf7;--soft:#2a1f39;--sky:#1d3040;--head:#c9a3e8;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1d1528;--ink:#f1eaf7;--soft:#2a1f39;--sky:#1d3040;--head:#c9a3e8;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;color:var(--head);line-height:1.1;margin:0 0 14px}
+h1{font-size:clamp(2.6rem,7vw,4.6rem)}h2{font-size:clamp(1.8rem,4vw,2.7rem)}
+.w{max-width:1080px;margin:auto;padding:0 20px}section{padding:64px 0}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:#fff;z-index:5;border-bottom:3px solid var(--y)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;height:72px}
+header img{height:62px}.brand{font:600 1.8rem Fredoka,sans-serif;color:#6c3f91;text-decoration:none}.brand span{color:#ff6f42}
+nav a{color:#35264a;text-decoration:none;font-weight:700;margin-right:20px}
+.btn{display:inline-block;background:var(--p);color:#fff!important;border:0;border-radius:99px;padding:12px 24px;font:600 1rem Fredoka,sans-serif;text-decoration:none;cursor:pointer;margin:0}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+.hero{background:var(--sky);padding:56px 0 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:end}
+.hero p{max-width:34ch;font-size:1.2rem}.copy{padding-bottom:56px}
+.toy{position:relative;height:340px}.toy i{position:absolute;bottom:0;border-radius:18px;display:block;animation:drop .7s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes drop{from{transform:translateY(-420px)}}
+.a{left:2%;width:31%;height:130px;background:var(--y)}.b{left:35%;width:29%;height:180px;background:var(--o);animation-delay:.2s!important}
+.c{left:66%;width:34%;height:100px;background:var(--g);border-radius:200px 200px 10px 10px!important;animation-delay:.4s!important}
+.c:after{content:"";position:absolute;left:30%;right:30%;bottom:0;height:45%;background:var(--sky);border-radius:99px 99px 0 0}
+.r{left:31%;width:37%;height:100px;bottom:184px!important;background:var(--p);clip-path:polygon(50% 0,100% 100%,0 100%);animation-delay:.6s!important}
+.s{left:10%;width:80px;height:80px;bottom:136px!important;background:var(--y);border-radius:50%!important;animation-delay:.5s!important}
+.stack{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;align-items:end;margin:28px 0 16px}
+.stack button{border:0;border-radius:16px 16px 8px 8px;font:600 1.05rem Fredoka,sans-serif;color:#2b1c3d;cursor:pointer;padding:12px 4px;transition:transform .2s}
+.stack button[aria-pressed=true]{transform:translateY(-12px);box-shadow:0 12px 0 var(--head)}
+#info{background:var(--soft);border-radius:24px;padding:28px;margin-top:28px}#info h3{font-size:1.6rem}
+.day{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.day div{border-top:8px solid var(--y);padding-top:16px}.day div:nth-child(2){border-color:var(--o)}.day div:nth-child(3){border-color:var(--g)}
+.visit{background:var(--soft)}.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+label{display:block;font-weight:700;margin-bottom:12px}input,select{display:block;width:100%;padding:12px;border:2px solid var(--p);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;margin-top:4px}
+footer{background:#7f52a3;color:#fff;padding:28px 0;text-align:center}
+@media(max-width:760px){nav a:not(.btn){display:none}nav a{margin:0}header img{height:54px}.hero .w,.visit .w,.day{grid-template-columns:1fr}.copy{padding:0}.toy{height:300px}section{padding:48px 0}.stack{gap:5px}.stack button{font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.hero{background:radial-gradient(circle at 75% 35%,var(--bg),var(--sky) 65%);padding:40px 0}
+.hero .w{align-items:center}.copy{padding:0}
+.view{perspective:900px;height:460px;touch-action:pan-y}
+.scene{position:relative;height:100%;transform-style:preserve-3d;transition:transform .25s ease-out}
+.pod{position:absolute;left:8%;right:8%;bottom:-30px;height:200px;border-radius:50%;background:var(--g);box-shadow:0 22px 0 #3f8a43,0 45px 40px #0004;transform:rotateX(72deg)}
+.rain{position:absolute;left:5%;right:5%;top:40px;aspect-ratio:2/1;border-radius:999px 999px 0 0;background:radial-gradient(circle at 50% 100%,transparent 50%,var(--p) 51% 56%,#6db060 57% 62%,#ffcd00 63% 68%,#ff6f42 69% 70.5%,transparent 71%);transform:translateZ(-120px)}
+.bub{position:absolute;border-radius:50%;display:grid;place-items:center;box-shadow:inset -10px -16px 30px #0002,inset 10px 12px 24px #fff9,0 24px 30px #0003;animation:bob 5s ease-in-out infinite}
+.bub img{width:82%}.fl{position:absolute;filter:drop-shadow(0 16px 12px #0004);animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -16px}}
+.cube{position:absolute;width:var(--s);height:var(--s);transform-style:preserve-3d;animation:spin 14s linear infinite}
+.cube b{position:absolute;inset:0;display:grid;place-items:center;border-radius:10px;font:600 calc(var(--s)*.55) Fredoka,sans-serif;color:#fff;background:var(--c);border:4px solid #fff8}
+@keyframes spin{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(-20deg) rotateY(360deg)}}
+.stack button{box-shadow:inset 0 8px 0 #fff7,0 10px 0 #0003}
+#info{display:flex;gap:20px;align-items:center}#info img{width:110px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:30px}
+.tile{border-radius:28px;padding:22px;text-align:center;color:#2b1c3d;background:var(--c);box-shadow:0 12px 0 #0002,0 26px 30px #0002;transform-style:preserve-3d;transition:transform .2s}
+.tile h3{color:#2b1c3d;transform:translateZ(30px)}.tile img{width:110px;transform:translateZ(60px);filter:drop-shadow(0 14px 10px #0004)}
+@media(max-width:760px){.view{height:360px}.tiles{grid-template-columns:1fr 1fr;gap:16px}.tile{padding:14px}.tile img{width:80px}#info img{width:70px}}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:30px}.gal figure{margin:0;background:#fff;color:#35264a;padding:12px 12px 8px;border-radius:14px;box-shadow:0 22px 34px #0003;transform:rotate(-3deg);transition:transform .25s;text-align:center;font:600 1.05rem Fredoka,sans-serif}.gal figure:nth-child(even){transform:rotate(3deg)}.gal figure:hover{transform:rotate(0) translateY(-10px)}.gal span{display:grid;place-items:center;aspect-ratio:4/3;border-radius:8px;font-size:4rem;background:var(--c);margin-bottom:6px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0;list-style:none}.steps li{background:var(--soft);border-radius:22px;padding:22px;box-shadow:0 10px 0 var(--c)}.steps b{display:block;font:600 1.25rem Fredoka,sans-serif;color:var(--head)}
+details{background:var(--soft);border-radius:16px;padding:16px 20px;margin-bottom:12px}summary{font:600 1.1rem Fredoka,sans-serif;cursor:pointer}
+.banner{background:#7f52a3;color:#fff;text-align:center}.banner h2{color:#fff}.banner .btn{background:#ffcd00;color:#35264a!important;box-shadow:0 8px 0 #b89300}
+@media(max-width:760px){.gal{grid-template-columns:1fr 1fr;gap:16px}.gal span{font-size:2.6rem}.steps{grid-template-columns:1fr}}
+
+img{max-width:100%}
+.tile img,#info img{height:116px;object-fit:cover;border-radius:18px}
+.bub img{height:100%;object-fit:cover;border-radius:50%;}
+@media(max-width:760px){.tile img,#info img{height:90px}}
+</style></head><body>
+<header><div class="w"><a class="brand" href="#top" aria-label="Ivy Kids Preschool">Ivy <span>Kids</span></a><nav><a href="#programs">Programmes</a><a href="#day">Learning</a><a class="btn" href="#visit">Enquire now</a></nav></div></header>
+<main id="top">
+<div class="hero"><div class="w"><div class="copy"><h1>Little hands, big discoveries</h1><p>A preschool and day care in Mathigiri, Hosur, for children aged 2 to 6 years.</p><a class="btn" href="#visit">Book a school visit</a></div><div class="view" id="view" aria-hidden="true"><div class="scene" id="scene"><div class="rain"></div><div class="pod"></div><div class="bub" style="left:6%;bottom:70px;width:46%;aspect-ratio:1;translate:0 0;transform:translateZ(60px);background:#ffcd00"><img src="https://images.unsplash.com/photo-1761208664165-99a2f57e937d?auto=format&fit=crop&w=1400&q=85" alt=""></div><div class="bub" style="right:4%;bottom:120px;width:38%;aspect-ratio:1;transform:translateZ(10px);animation-delay:-2s;background:#ff8a65"><img src="https://images.unsplash.com/photo-1692269725836-fbd72e98883f?auto=format&fit=crop&w=1200&q=82" alt=""></div><div class="bub" style="left:35%;top:20px;width:28%;aspect-ratio:1;transform:translateZ(-30px);animation-delay:-1s;background:#a8ddf7"><img src="https://images.unsplash.com/photo-1692269726203-fa0d613eec37?auto=format&fit=crop&w=1200&q=82" alt=""></div><img class="fl" src="https://images.unsplash.com/photo-1777056481869-feac70afe522?auto=format&fit=crop&w=1200&q=82" alt="" style="width:28%;right:14%;bottom:0;transform:translateZ(130px)"><img class="fl" src="https://images.unsplash.com/photo-1761208663763-c4d30657c910?auto=format&fit=crop&w=1200&q=82" alt="" style="width:19%;right:2%;top:0;transform:translateZ(90px);animation-delay:-2s"><img class="fl" src="https://images.unsplash.com/photo-1780844824566-2fb198a6b93c?auto=format&fit=crop&w=1200&q=82" alt="" style="width:20%;left:2%;top:10px;transform:translateZ(40px)"><span class="cube" data-t="ABC" style="--s:64px;--c:#7f52a3;left:2%;bottom:20px"></span><span class="cube" data-t="123" style="--s:48px;--c:#ff6f42;right:0;top:42%"></span></div></div></div></div>
+<section id="programs"><div class="w"><h2>Which block is your child on?</h2><p>Tap a programme to see what we focus on at that age.</p><div class="stack" id="stack"></div><div id="info" aria-live="polite"></div></div></section>
+<section id="day"><div class="w"><h2>How children learn here</h2><div class="day"><div><h3>Play first</h3><p>Blocks, pretend play and puzzles build thinking and problem solving.</p></div><div><h3>Talk and listen</h3><p>Stories, rhymes and circle time help children find their words.</p></div><div><h3>Move and make</h3><p>Art, music and active games build balance, grip and confidence.</p></div></div></div></section>
+<section id="play"><div class="w"><h2>A day full of wonder</h2><div class="tiles"><div class="tile" style="--c:#ffd9cc"><img src="https://images.unsplash.com/photo-1761208664165-99a2f57e937d?auto=format&fit=crop&w=1400&q=85" alt=""><h3>Art and craft</h3></div><div class="tile" style="--c:#e6d4f5"><img src="https://images.unsplash.com/photo-1692269725836-fbd72e98883f?auto=format&fit=crop&w=1200&q=82" alt=""><h3>Story time</h3></div><div class="tile" style="--c:#cdeefd"><img src="https://images.unsplash.com/photo-1692269726203-fa0d613eec37?auto=format&fit=crop&w=1200&q=82" alt=""><h3>Music and rhymes</h3></div><div class="tile" style="--c:#d6efd0"><img src="https://images.unsplash.com/photo-1777056481869-feac70afe522?auto=format&fit=crop&w=1200&q=82" alt=""><h3>Puzzles and logic</h3></div></div></div></section>
+<section id="gallery"><div class="w"><h2>Laugh, play, learn</h2><div class="gal"><figure><span style="--c:#fff0b3">🛝</span>Outdoor play</figure><figure><span style="--c:#ffd9cc">🎨</span>Messy art</figure><figure><span style="--c:#e6d4f5">📚</span>Story circle</figure><figure><span style="--c:#cdeefd">🥁</span>Music time</figure><figure><span style="--c:#d6efd0">🧱</span>Block building</figure><figure><span style="--c:#ffe0ef">🎉</span>Celebrations</figure></div></div></section>
+<section><div class="w"><h2>A sample day at Ivy Kids</h2><ol class="steps"><li style="--c:#ffcd00"><b>Welcome circle</b>Greetings, songs and settling in.</li><li style="--c:#ff6f42"><b>Learning time</b>Hands-on activities suited to each age.</li><li style="--c:#6db060"><b>Snack and play</b>Healthy habits, sharing and free play.</li><li style="--c:#7f52a3"><b>Story goodbye</b>A calm story before going home.</li></ol></div></section>
+<section><div class="w"><h2>Joining is simple</h2><ol class="steps"><li style="--c:#ff6f42"><b>1. Enquire</b>Tell us your child’s age.</li><li style="--c:#ffcd00"><b>2. Visit</b>See the classrooms and meet the team.</li><li style="--c:#6db060"><b>3. Choose</b>Pick the right programme.</li><li style="--c:#7f52a3"><b>4. Enrol</b>Complete the admission form.</li></ol></div></section>
+<section><div class="w"><h2>Questions parents ask</h2><details><summary>What ages do you take?</summary>Children from 2 to 6 years, from Playgroup to UKG.</details><details><summary>Do you offer day care?</summary>Yes. Contact us for ages and timings.</details><details><summary>Where is the school?</summary>Amman Nagar, Navadhi Road, Mathigiri Circle, Hosur.</details><details><summary>How do I apply?</summary>Send an enquiry below or visit the school.</details></div></section>
+<section class="banner"><div class="w"><h2>Give your child a happy first school</h2><a class="btn" href="#visit">Book a school visit</a></div></section>
+<section class="visit" id="visit"><div class="w"><div><h2>Come and see us</h2><p>Door No. 28, Amman Nagar, Navadhi Road,<br>Mathigiri Circle, Hosur 635110</p><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/z9DJE9qFzqQuhVZP8">Get directions</a></div>
+<form id="f"><h2>Admission enquiry</h2><label>Parent’s name<input id="n" required></label><label>Child’s programme<select id="g"></select></label><button class="btn">Send on WhatsApp</button><p id="m" role="status"></p></form></div></section>
+</main>
+<footer><div class="w">Ivy Kids Preschool, Mathigiri, Hosur</div></footer>
+<script>
+const PHONE=""; // school's WhatsApp number with country code, e.g. 91XXXXXXXXXX
+const P=[["Playgroup","2 to 3 years","Settling in, sharing, first words and sensory play.","#ffcd00",90],["Nursery","3 to 4 years","Colours, shapes, rhymes and doing small things independently.","#ff9a76",120],["LKG","4 to 5 years","Letter sounds, numbers, drawing and speaking in a group.","#98cf8c",150],["UKG","5 to 6 years","Early reading, writing and maths to get ready for Class 1.","#c9a3e8",180],["Day Care","Ask us about ages","A safe, caring space for play and rest beyond class hours.","#a8ddf7",120]];
+const K=["https://images.unsplash.com/photo-1761208663763-c4d30657c910?auto=format&fit=crop&w=1200&q=82","https://images.unsplash.com/photo-1780844824566-2fb198a6b93c?auto=format&fit=crop&w=1200&q=82","https://images.unsplash.com/photo-1761208664165-99a2f57e937d?auto=format&fit=crop&w=1400&q=85","https://images.unsplash.com/photo-1692269725836-fbd72e98883f?auto=format&fit=crop&w=1200&q=82","https://images.unsplash.com/photo-1692269726203-fa0d613eec37?auto=format&fit=crop&w=1200&q=82"];
+document.querySelectorAll(".cube").forEach(c=>{const s="calc(var(--s)/2)";["","rotateY(90deg)","rotateY(180deg)","rotateY(-90deg)","rotateX(90deg)","rotateX(-90deg)"].forEach((r,i)=>{const b=document.createElement("b");b.textContent=c.dataset.t[i%3];b.style.transform=`${r} translateZ(${s})`;c.append(b)})});
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
+const tilt=(area,el,n)=>{area.onpointermove=e=>{const r=area.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(900px) rotateY(${x*n}deg) rotateX(${-y*n}deg)`};area.onpointerleave=()=>el.style.transform=""};
+tilt(view,scene,22);document.querySelectorAll(".tile").forEach(t=>tilt(t,t,28))}
+function show(i){[...stack.children].forEach((b,j)=>b.setAttribute("aria-pressed",i==j));info.innerHTML=`<img src="${K[i]}" alt=""><div><h3>${P[i][0]}, ${P[i][1].toLowerCase()}</h3>${P[i][2]}</div>`;g.selectedIndex=i}
+P.forEach((p,i)=>{const b=document.createElement("button");b.textContent=p[0];b.style.cssText=`height:${p[4]}px;background:${p[3]}`;b.onclick=()=>show(i);stack.append(b);g.add(new Option(p[0]))});show(0);
+f.onsubmit=e=>{e.preventDefault();if(!PHONE){m.textContent="Our phone number will be added soon. Please visit us at the address shown.";return}window.open(`https://wa.me/${PHONE}?text=`+encodeURIComponent(`Hello, I am ${n.value}. I would like to know about ${g.value} admission at Ivy Kids.`),"_blank")};
+</script><div class="w" style="padding:0 20px 28px;text-align:center;color:#766b80;font-size:.82rem">Website concept preview. Photography is illustrative stock imagery and does not depict Ivy Kids students or premises.</div>
+</body></html>
